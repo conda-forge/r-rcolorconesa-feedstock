@@ -3,7 +3,7 @@
 
 package:
   name: r-rcolorconesa
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 46f1ac3a18fcb4764aa1e0d5acb71652cc5616959c6c9fbceaaae179e15e822c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
